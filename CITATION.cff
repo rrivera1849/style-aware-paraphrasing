@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use the style-aware paraphraser or its evaluation artifacts, please cite the following paper."
+title: "Style-Aware Paraphrasing"
+repository-code: https://github.com/rrivera1849/style-aware-paraphrasing
+authors:
+  - family-names: Rivera Soto
+    given-names: Rafael Alberto
+  - family-names: Chen
+    given-names: Barry Y.
+  - family-names: Andrews
+    given-names: Nicholas
+preferred-citation:
+  type: conference-paper
+  title: "Attacks on Machine-Text Detectors Retain Stylistic Fingerprints"
+  authors:
+    - family-names: Rivera Soto
+      given-names: Rafael Alberto
+    - family-names: Chen
+      given-names: Barry Y.
+    - family-names: Andrews
+      given-names: Nicholas
+  collection-title: Proceedings of the 43rd International Conference on Machine Learning
+  volume: 306
+  year: 2026
+  start: 105258
+  end: 105279
+  url: https://proceedings.mlr.press/v306/rivera-soto26a.html
